@@ -1,0 +1,14 @@
+bin/creo9-mcp.exe
+.venv_cad/
+solvers/
+native/*.exe
+native/*.dll
+native/*.obj
+native/*.lib
+native/*.exp
+native/*.dat
+native/config.pro
+native/*status*.json
+trail.txt*
+*.log
+__pycache__/
